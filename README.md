@@ -84,9 +84,14 @@ secop/
   excel.py           Lectura y escritura de los Excel
 ```
 
-## Revisión de estilo
+## instalacion
 
 ```powershell
-pip install -r requirements-dev.txt
+winget install -e --id Python.Python.3.12
+winget install -e --id Git.Git
+git clone https://github.com/Simonsanchezs/automatizacionDiari.git
+cd automatizacionDiari
+python -m pip install -r requirements.txt
+
 python -m ruff check .
 ```
