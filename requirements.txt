@@ -1,0 +1,3 @@
+# Probado con Python 3.12
+openpyxl>=3.1      # leer y escribir los Excel
+playwright>=1.40   # controlar Edge para leer el portal SECOP II

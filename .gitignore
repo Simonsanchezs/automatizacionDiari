@@ -1,0 +1,28 @@
+# Perfil de Edge usado por secop_portal.py (cookies de sesión, contraseñas, historial)
+perfil_edge_secop/
+
+# Datos de contratación: Excel de entrada/salida y lecturas guardadas de SECOP
+*.xlsx
+*.xls
+*.csv
+~$*.xlsx
+*.jsonl
+
+# Python y herramientas
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Variables de entorno / secretos
+.env
+
+# Notas personales
+comandosejec.txt
+
+# Sistema / editor
+Thumbs.db
+desktop.ini
+.vscode/
